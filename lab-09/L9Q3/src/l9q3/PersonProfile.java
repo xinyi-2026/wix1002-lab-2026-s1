@@ -1,0 +1,25 @@
+package l9q3;
+
+public class PersonProfile {
+    
+    private String name;
+    private String gender;
+    private String date;
+    
+    public PersonProfile(String name, String gender, String date){
+        this.name = name;
+        this.gender = gender;
+        this.date = date;
+    }
+    
+    public String getName(){
+        return name;
+    }
+    
+    public void display(){
+        System.out.println("Name: " + name);
+        System.out.println("Gender: " + gender);
+        System.out.println("Date of birth: " + date);
+    }
+    
+}
